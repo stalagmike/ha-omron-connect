@@ -1,0 +1,41 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Omron Connect",
+        "description": "Enter your Omron Connect account credentials.",
+        "data": {
+          "email": "Email",
+          "password": "Password",
+          "country": "Country"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reauthenticate Omron Connect",
+        "description": "Enter a new password for {email}.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid email or password.",
+      "cannot_connect": "Unable to reach Omron servers.",
+      "unknown": "An unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This account is already configured.",
+      "reauth_successful": "Reauthentication successful."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "systolic": { "name": "Systolic blood pressure" },
+      "diastolic": { "name": "Diastolic blood pressure" },
+      "pulse": { "name": "Pulse" }
+    },
+    "binary_sensor": {
+      "irregular_heartbeat": { "name": "Irregular heartbeat" }
+    }
+  }
+}
