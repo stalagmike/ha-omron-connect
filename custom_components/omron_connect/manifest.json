@@ -4,7 +4,7 @@
   "codeowners": [],
   "config_flow": true,
   "dependencies": [],
-  "documentation": "https://github.com/staiger/ha-omron-connect",
+  "documentation": "https://github.com/mstaiger/ha-omron-connect",
   "iot_class": "cloud_polling",
   "requirements": ["omramin @ git+https://github.com/bugficks/omramin.git"],
   "version": "0.1.0"
