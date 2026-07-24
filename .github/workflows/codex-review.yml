@@ -1,0 +1,19 @@
+name: Codex Review
+
+on:
+  pull_request_target:
+    types: [opened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  request-review:
+    runs-on: ubuntu-latest
+    steps:
+      # Post as a Codex-connected account (a PAT in CODEX_REVIEW_TOKEN), not the
+      # default GITHUB_TOKEN — Codex ignores triggers authored by github-actions[bot].
+      - run: gh pr comment "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --body "@codex review"
+        env:
+          GH_TOKEN: ${{ secrets.CODEX_REVIEW_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
